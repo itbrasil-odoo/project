@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2026 IT Brasil
+     License LGPL-3.0 or later (https://www.gnu.org/licenses/lgpl). -->
+<odoo>
+    <record id="project_project_view_form" model="ir.ui.view">
+        <field name="name">project.project.form.subtask.pipeline</field>
+        <field name="model">project.project</field>
+        <field name="inherit_id" ref="project.edit_project" />
+        <field name="arch" type="xml">
+            <xpath expr="//setting[@id='project_milestone_setting']" position="after">
+                <setting
+                    class="col-lg-12"
+                    id="subtask_pipeline_setting"
+                    help="Show each sub-task as its own card in the kanban, for everyone"
+                >
+                    <field name="show_subtasks_in_pipeline" />
+                </setting>
+            </xpath>
+        </field>
+    </record>
+</odoo>

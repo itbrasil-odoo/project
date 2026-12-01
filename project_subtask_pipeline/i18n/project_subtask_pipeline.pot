@@ -1,0 +1,79 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* project_subtask_pipeline
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-01 12:37+0000\n"
+"PO-Revision-Date: 2026-12-01 12:37+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: project_subtask_pipeline
+#: model:ir.model.fields,field_description:project_subtask_pipeline.field_project_project__display_name
+#: model:ir.model.fields,field_description:project_subtask_pipeline.field_project_task__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: project_subtask_pipeline
+#: model:ir.model.fields,field_description:project_subtask_pipeline.field_project_project__id
+#: model:ir.model.fields,field_description:project_subtask_pipeline.field_project_task__id
+msgid "ID"
+msgstr ""
+
+#. module: project_subtask_pipeline
+#: model:ir.model,name:project_subtask_pipeline.model_project_project
+msgid "Project"
+msgstr ""
+
+#. module: project_subtask_pipeline
+#: model:ir.module.module,shortdesc:base.module_project_subtask_pipeline
+msgid "Project Sub-tasks in Pipeline"
+msgstr ""
+
+#. module: project_subtask_pipeline
+#: model_terms:ir.ui.view,arch_db:project_subtask_pipeline.project_project_view_form
+msgid "Show each sub-task as its own card in the kanban, for everyone"
+msgstr ""
+
+#. module: project_subtask_pipeline
+#: model:ir.model.fields,help:project_subtask_pipeline.field_project_project__show_subtasks_in_pipeline
+msgid ""
+"Show every sub-task of this project as its own card in the kanban, in its "
+"own stage, for all users."
+msgstr ""
+
+#. module: project_subtask_pipeline
+#: model:ir.module.module,summary:base.module_project_subtask_pipeline
+msgid "Show the sub-tasks of a project as their own cards in the kanban"
+msgstr ""
+
+#. module: project_subtask_pipeline
+#: model:ir.model.fields,field_description:project_subtask_pipeline.field_project_project__show_subtasks_in_pipeline
+msgid "Sub-tasks in Pipeline"
+msgstr ""
+
+#. module: project_subtask_pipeline
+#: model:ir.model,name:project_subtask_pipeline.model_project_task
+msgid "Task"
+msgstr ""
+
+#. module: project_subtask_pipeline
+#: model:ir.model.fields,help:project_subtask_pipeline.field_project_task__display_name
+msgid ""
+"Use these keywords in the title to set new tasks:\n"
+"\n"
+"            #tags Set tags on the task\n"
+"            @user Assign the task to a user\n"
+"            ! Set the task a medium priority\n"
+"            !! Set the task a high priority\n"
+"            !!! Set the task a urgent priority\n"
+"\n"
+"            Make sure to use the right format and order e.g. Improve the configuration screen #feature #v16 @Mitchell !"
+msgstr ""

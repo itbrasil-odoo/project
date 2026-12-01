@@ -1,0 +1,45 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* project_subtask_pipeline
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-01 12:37+0000\n"
+"PO-Revision-Date: 2026-12-01 12:37+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#. module: project_subtask_pipeline
+#: model:ir.module.module,shortdesc:base.module_project_subtask_pipeline
+msgid "Project Sub-tasks in Pipeline"
+msgstr "Subtarefas no kanban do projeto"
+
+#. module: project_subtask_pipeline
+#: model_terms:ir.ui.view,arch_db:project_subtask_pipeline.project_project_view_form
+msgid "Show each sub-task as its own card in the kanban, for everyone"
+msgstr "Mostra cada subtarefa como um cartão próprio no kanban, para todos"
+
+#. module: project_subtask_pipeline
+#: model:ir.model.fields,help:project_subtask_pipeline.field_project_project__show_subtasks_in_pipeline
+msgid ""
+"Show every sub-task of this project as its own card in the kanban, in its "
+"own stage, for all users."
+msgstr ""
+"Mostra todas as subtarefas deste projeto como cartões próprios no kanban, "
+"cada uma na sua etapa, para todos os usuários."
+
+#. module: project_subtask_pipeline
+#: model:ir.module.module,summary:base.module_project_subtask_pipeline
+msgid "Show the sub-tasks of a project as their own cards in the kanban"
+msgstr "Mostra as subtarefas de um projeto como cartões próprios no kanban"
+
+#. module: project_subtask_pipeline
+#: model:ir.model.fields,field_description:project_subtask_pipeline.field_project_project__show_subtasks_in_pipeline
+msgid "Sub-tasks in Pipeline"
+msgstr "Exibir subtarefas no kanban"
